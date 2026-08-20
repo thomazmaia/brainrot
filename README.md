@@ -1,1 +1,1 @@
-# brainrot
+# brainrot - README
